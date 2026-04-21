@@ -1,0 +1,17 @@
+class Outer{
+    static int a=5;
+    static class Inner {
+        void ma()
+        {
+            System.out.printlm(a);
+
+        }
+    }
+}
+class StaticNested1
+{
+    public sytatic void main(String[]args)
+    {
+        Outer obj =new
+    }
+}
